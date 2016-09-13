@@ -271,6 +271,5 @@ Input Component radio :
     The <lightning:tooltip content="World Health Organization"><a href="#">WHO</a></lightning:tooltip> was founded in 1948.
 </aura:component>
 ```
-
-![screen shot 2016-09-13 at 4 28 42 pm](https://cloud.githubusercontent.com/assets/2276156/18492747/e78c5ebe-79da-11e6-886b-6d1404c10eb6.png)
+![screen shot 2016-09-13 at 6 58 33 pm](https://cloud.githubusercontent.com/assets/2276156/18494445/28c19ab2-79e4-11e6-8fc0-7e6b8ed20cd8.png)
 
