@@ -153,11 +153,14 @@ Input Component Number:
     label="Password" value="12345" formatter="currency"/>
 ```
    Input Component Phone:
+
 ```html   
     <lightning:input type="tel" name="Phone" 
     label="Phone" value="" />
 ```
-    Input Component checkbox :
+
+   Input Component checkbox :
+
  ```html 
     <lightning:input type="checkbox" name="checkbox " 
     label="Checkbox " value="" />
@@ -165,6 +168,7 @@ Input Component Number:
 ![screen shot 2016-09-13 at 4 27 29 pm](https://cloud.githubusercontent.com/assets/2276156/18491961/f32f784a-79d6-11e6-964d-cfda358d8009.png)
 
   Input Component toggle  :  
+
 ```html 
     <lightning:input type="toggle" name="toggle" 
     label="Toggle" value="" />
@@ -173,9 +177,79 @@ Input Component Number:
 ![screen shot 2016-09-13 at 4 27 34 pm](https://cloud.githubusercontent.com/assets/2276156/18491979/0788c756-79d7-11e6-8974-808d6b42eaba.png)
 
 Input Component radio :
+
 ```html 
     <lightning:input type="radio" name="Radio" 
     label="Radio" value="" />
 ```
 
 ![screen shot 2016-09-13 at 4 27 44 pm](https://cloud.githubusercontent.com/assets/2276156/18491992/16ccb394-79d7-11e6-9aab-8b06df2ae2b3.png)
+
+**Grid Component**
+
+```html
+<aura:component>
+    <div>
+        <lightning:layout>
+            <lightning:layoutItem padding="around-small">
+                <div>1</div>
+            </lightning:layoutItem>
+            <lightning:layoutItem padding="around-small">
+                <div>2</div>
+            </lightning:layoutItem>
+            <lightning:layoutItem padding="around-small">
+                <div>3</div>
+            </lightning:layoutItem>
+            <lightning:layoutItem padding="around-small">
+                <div>4</div>
+            </lightning:layoutItem>
+        </lightning:layout>
+    </div>
+</aura:component>
+```
+
+![screen shot 2016-09-13 at 4 28 02 pm](https://cloud.githubusercontent.com/assets/2276156/18492370/ff883314-79d8-11e6-8254-61c042366c28.png)
+
+**Menu Item**
+
+```html
+<aura:component>
+    <lightning:buttonMenu alternativeText="Toggle menu">
+        <lightning:menuItem label="Menu Item 1" value="menuitem1" iconName="utility:table" />
+    </lightning:buttonMenu>
+</aura:component>
+```
+
+![screen shot 2016-09-13 at 4 29 32 pm](https://cloud.githubusercontent.com/assets/2276156/18492574/037d5188-79da-11e6-9a20-738a7bcbb7eb.png)
+
+**Select Component**
+
+```html
+<aura:component>
+    <lightning:select name="select1" label="Select an item" onchange="{!c.doSomething}">
+        <option value="">choose one...</option>
+        <option value="1">one</option>
+        <option value="2">two</option>
+    </lightning:select>
+</aura:component>
+```
+
+![screen shot 2016-09-13 at 4 28 17 pm](https://cloud.githubusercontent.com/assets/2276156/18492609/2aeb7eb6-79da-11e6-8842-eead835bcf58.png)
+
+**tab component **
+
+```html
+<aura:component>
+    <lightning:tabset>
+        <lightning:tab>
+            <aura:set attribute="label">
+                Item One
+                <lightning:icon iconName="utility:connected_apps" />
+            </aura:set>
+        </lightning:tab>
+    </lightning:tabset>
+</aura:component>
+```
+
+![screen shot 2016-09-13 at 4 28 27 pm](https://cloud.githubusercontent.com/assets/2276156/18492656/69bf02de-79da-11e6-95cb-5d93dc45171d.png)
+
