@@ -83,4 +83,99 @@
 
 ![screen shot 2016-09-13 at 4 25 52 pm](https://cloud.githubusercontent.com/assets/2276156/18490830/b02f209a-79d1-11e6-9c2a-8884b2954a33.png)
 
+**Formatted Date Time**
+```html
+Displays: 8/2/2016
 
+<aura:component>
+    <lightning:formattedDate value="1470174029742" />
+</aura:component>
+    
+Displays: Tuesday, Aug 02, 16
+
+<aura:component>
+    <lightning:formattedDate value="1470174029742" year="2-digit" month="short" day="2-digit" weekday="long"/>
+</aura:component>
+    
+Displays: 8/2/2016, 3:15 PM PDT
+
+<aura:component>
+    <lightning:formattedDate value="1470174029742" year="numeric" month="numeric" day="numeric"  hour="2-digit" minute="2-digit" timeZoneName="short" />
+</aura:component>
+```
+
+
+![screen shot 2016-09-13 at 4 26 44 pm](https://cloud.githubusercontent.com/assets/2276156/18491522/cbe8083a-79d4-11e6-91ca-cab0e8df966b.png)
+
+Formatted Number 
+
+```html
+<aura:component>
+    <lightning:formattedNumber value="5000" style="currency" currency="USD" />
+</aura:component>
+In this example the formatted number displays as 50%.
+
+<aura:component>
+    <lightning:formattedNumber value="0.5" style="percent" />
+</aura:component>
+```
+![screen shot 2016-09-13 at 4 26 53 pm](https://cloud.githubusercontent.com/assets/2276156/18491744/e3bd9d16-79d5-11e6-9aef-f5501db3193d.png)
+
+```html
+<aura:component>
+    <lightning:icon iconName="action:approval" size="large" alternativeText="Indicates approval"/>
+</aura:component>
+```
+
+
+![screen shot 2016-09-13 at 4 26 58 pm](https://cloud.githubusercontent.com/assets/2276156/18491783/22448ae0-79d6-11e6-92b8-da477d454ff7.png)
+
+**Input**
+
+Input Component Number:
+
+```html
+    <lightning:input type="number" name="ItemPrice" 
+    label="Price" value="12345" formatter="currency"/>
+```
+
+![screen shot 2016-09-13 at 4 27 09 pm](https://cloud.githubusercontent.com/assets/2276156/18491951/e2039308-79d6-11e6-807a-5582a16f3fdd.png)
+
+  Input Component Email :    
+ ```html 
+    <lightning:input type="email " name="Email" 
+    label="Email" />
+   ```
+  Input Component Password :
+
+```html    
+    <lightning:input type="password" name="password" 
+    label="Password" value="12345" formatter="currency"/>
+```
+   Input Component Phone:
+```html   
+    <lightning:input type="tel" name="Phone" 
+    label="Phone" value="" />
+```
+    Input Component checkbox :
+ ```html 
+    <lightning:input type="checkbox" name="checkbox " 
+    label="Checkbox " value="" />
+ ```
+![screen shot 2016-09-13 at 4 27 29 pm](https://cloud.githubusercontent.com/assets/2276156/18491961/f32f784a-79d6-11e6-964d-cfda358d8009.png)
+
+  Input Component toggle  :  
+```html 
+    <lightning:input type="toggle" name="toggle" 
+    label="Toggle" value="" />
+ ```
+    
+![screen shot 2016-09-13 at 4 27 34 pm](https://cloud.githubusercontent.com/assets/2276156/18491979/0788c756-79d7-11e6-8974-808d6b42eaba.png)
+
+Input Component radio :
+```html 
+    <lightning:input type="radio" name="Radio" 
+    label="Radio" value="" />
+```
+
+![screen shot 2016-09-13 at 4 27 44 pm](https://cloud.githubusercontent.com/assets/2276156/18491992/16ccb394-79d7-11e6-9aab-8b06df2ae2b3.png)
