@@ -122,6 +122,8 @@ In this example the formatted number displays as 50%.
 ```
 ![screen shot 2016-09-13 at 4 26 53 pm](https://cloud.githubusercontent.com/assets/2276156/18491744/e3bd9d16-79d5-11e6-9aef-f5501db3193d.png)
 
+Lightning Icon Component
+
 ```html
 <aura:component>
     <lightning:icon iconName="action:approval" size="large" alternativeText="Indicates approval"/>
