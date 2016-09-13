@@ -236,7 +236,7 @@ Input Component radio :
 
 ![screen shot 2016-09-13 at 4 28 17 pm](https://cloud.githubusercontent.com/assets/2276156/18492609/2aeb7eb6-79da-11e6-8842-eead835bcf58.png)
 
-**tab component **
+**Tab Component**
 
 ```html
 <aura:component>
@@ -252,4 +252,22 @@ Input Component radio :
 ```
 
 ![screen shot 2016-09-13 at 4 28 27 pm](https://cloud.githubusercontent.com/assets/2276156/18492656/69bf02de-79da-11e6-95cb-5d93dc45171d.png)
+
+**TextArea Component**
+```html
+<lightning:textarea name="myTextArea" value="initial value" 
+    label="What are you thinking about?" onchange="{!c.countLength}" />
+```
+
+![screen shot 2016-09-13 at 4 28 35 pm](https://cloud.githubusercontent.com/assets/2276156/18492727/c897acca-79da-11e6-8a87-8d4b05cd970e.png)
+
+**Tooltip**
+
+```html
+<aura:component>
+    The <lightning:tooltip content="World Health Organization"><a href="#">WHO</a></lightning:tooltip> was founded in 1948.
+</aura:component>
+```
+
+![screen shot 2016-09-13 at 4 28 42 pm](https://cloud.githubusercontent.com/assets/2276156/18492747/e78c5ebe-79da-11e6-886b-6d1404c10eb6.png)
 
