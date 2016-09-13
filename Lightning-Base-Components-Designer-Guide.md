@@ -65,6 +65,22 @@
 
 ![screen shot 2016-09-13 at 4 25 27 pm](https://cloud.githubusercontent.com/assets/2276156/18490767/6bf8750c-79d1-11e6-9558-7da2bf553b80.png)
 
+**Card Component**
 
+```html
+<aura:component>
+    <lightning:card footer="Card Footer">
+        <aura:set attribute="title">
+            <lightning:badge label=”Hello”/>
+        </aura:set>
+        <aura:set attribute=”actions”>
+            <lightning:button label="New"/>
+        </aura:set>
+            Card Body (custom component)
+    </lightning:card>
+</aura:component>
+```
+
+![screen shot 2016-09-13 at 4 25 52 pm](https://cloud.githubusercontent.com/assets/2276156/18490830/b02f209a-79d1-11e6-9c2a-8884b2954a33.png)
 
 
