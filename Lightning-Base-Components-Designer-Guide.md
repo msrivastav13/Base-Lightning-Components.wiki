@@ -51,6 +51,20 @@
 
 ![screen shot 2016-09-13 at 4 24 20 pm](https://cloud.githubusercontent.com/assets/2276156/18490625/ca6c4132-79d0-11e6-8066-33db4c0b5290.png)
 
+**Button Menu**
+```html
+<aura:component>
+    <lightning:buttonMenu alternativeText="More options" onselect="{! c.doSomething }">
+        <lightning:menuItem label="Menu Item One"   value="1" />
+        <lightning:menuItem label="Menu Item Two"   value="2" />
+        <lightning:menuItem label="Menu Item Three" value="3" />
+        <lightning:menuItem label="Menu Item Four"  value="4" disabled="true" />
+    </lightning:buttonMenu>
+</aura:component>
+```
+
+![screen shot 2016-09-13 at 4 25 27 pm](https://cloud.githubusercontent.com/assets/2276156/18490767/6bf8750c-79d1-11e6-9558-7da2bf553b80.png)
+
 
 
 
