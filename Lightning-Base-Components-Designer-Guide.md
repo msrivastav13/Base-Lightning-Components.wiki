@@ -1,3 +1,9 @@
+Use this along the reference document from salesforce to take full advantage of declarative Javascript 
+
+In your winter 17 and beyond salesforce instance use **https://[domain]/auradocs** to get the full attribute description and declarative offerings.
+
+This document contains visual guide for the base components 
+
 **Lightning Badge Component**
 
 ```html
