@@ -17,7 +17,7 @@ This document contains visual guide for the base components
 
 ```html
 <aura:component>
-    <lightning:button variant="brand" label="Submit" onclick="{! c.handleClick }" />
+    <lightning:button variant="brand" label="Download" iconName="utility:download" iconPosition="left" onclick="{! c.handleClick }" />
 </aura:component>
 ```
 ![screen shot 2016-09-13 at 4 23 52 pm](https://cloud.githubusercontent.com/assets/2276156/18490439/fc1cfe2a-79cf-11e6-8c8c-0227d298b476.png)
@@ -26,7 +26,7 @@ This document contains visual guide for the base components
 
 ```html
 <aura:component>
-    <lightning:button variant="brand" label="Download" iconName="utility:download" iconPosition="left" onclick="{! c.handleClick }" />
+    <lightning:button variant="brand" label="Submit" onclick="{! c.handleClick }" />
 </aura:component>
 ```
 
